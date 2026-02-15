@@ -1,0 +1,11 @@
+{
+  "ios": {
+    "bundleIdentifier": "com.anonymous.ucsc-meetup"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "d801d939-4756-4f72-b857-4871155836d8"
+    }
+  },
+  "owner": "huutristan"
+}

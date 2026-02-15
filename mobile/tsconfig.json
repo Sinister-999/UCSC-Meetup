@@ -1,0 +1,21 @@
+{
+  // TypeScript configuration for this Expo project.
+  // This file tells TypeScript how to check our code, which files to include,
+  // and provides useful shortcuts and strict type checking for safer development.
+  
+  "extends": "expo/tsconfig.base", // Start with Expo’s default TypeScript settings
+  "compilerOptions": {
+    "strict": true,                 // Enable strict type checking for safer code
+    "paths": {
+      "@/*": [                      // Allows importing using "@/..." as a shortcut to the project root
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",                      // Include all TypeScript files
+    "**/*.tsx",                     // Include all TypeScript React component files
+    ".expo/types/**/*.ts",          // Include Expo’s generated type definitions
+    "expo-env.d.ts",                 // Include the auto-generated Expo environment type file
+  ]
+}
